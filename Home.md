@@ -1,9 +1,3 @@
----
-layout: default
-title: Home
-nav_order: 1
----
-
 # Bem-vindo à Documentação do Sistema
 
 Esta é a documentação de alto nível (Features e Regras de negócio), arquitetural, ADRs, entre outros documentos croos-team, do sistema Multpex
